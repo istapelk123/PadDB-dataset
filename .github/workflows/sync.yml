@@ -17,8 +17,8 @@ jobs:
         run: |
           set -e
           mkdir -p data
-          curl -fsSL https://paddb.com/data/paddb.csv  -o data/paddb.csv
-          curl -fsSL https://paddb.com/data/paddb.json -o data/paddb.json
+          curl -fsSL https://www.paddb.com/data/paddb.csv  -o data/paddb.csv
+          curl -fsSL https://www.paddb.com/data/paddb.json -o data/paddb.json
           # Refuse obviously broken downloads (an HTML error page instead of data)
           head -c 40 data/paddb.csv | grep -q 'id,gpu,brand' || { echo "CSV looks wrong"; exit 1; }
           python3 -c "import json; d=json.load(open('data/paddb.json')); assert len(d['cards'])>50"
