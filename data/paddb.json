@@ -2,7 +2,7 @@
  "name": "PadDB GPU thermal pad database",
  "url": "https://www.paddb.com/data/",
  "license": "CC BY 4.0",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "columns": [
   "id",
   "gpu",
@@ -2649,11 +2649,11 @@
    "brand": "Gigabyte",
    "model": "Gaming OC 8G",
    "revisions": "Rev 1.0",
-   "pad_thicknesses": "VRAM front: 1.0 mm; VRM: 1.5 mm; Back: 3.0 mm",
+   "pad_thicknesses": "VRAM front: 2.25 mm; VRM: 1.0 mm; Back: 3.0 mm",
    "pad_sizes": "",
    "documented": "yes",
    "source_type": "Measured",
-   "notes": "Triple-fan Gaming OC, LHR revision. Pad sizes: measured by GPU repair shop GpuZelenograd (github.com/GpuZelenograd). One source, check before cutting. Revision of the measured card unknown.",
+   "notes": "Triple-fan Gaming OC. Pad sizes: GpuZelenograd and TechPowerUp (both measured) agree on 2.0 mm VRAM; for the VRM, GpuZelenograd measured 1.0 mm and TechPowerUp 1.3 mm. Pad thicknesses updated from Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/424). Check before cutting.",
    "url": "https://www.paddb.com/gpu/rtx-3070-aorus-gaming-oc-8g"
   },
   {
@@ -6809,11 +6809,11 @@
    "brand": "ASUS",
    "model": "ROG Astral LC 32GB",
    "revisions": "OC",
-   "pad_thicknesses": "",
+   "pad_thicknesses": "VRAM: 1.35 mm → 1.5 mm (very soft; or 1.25 mm firm); VRM: 1.5 mm (soft); Small pads: 1.25 mm; 12V-2x6 connector: 2.25 mm; Backplate: 2 mm",
    "pad_sizes": "",
-   "documented": "no",
+   "documented": "yes",
    "source_type": "",
-   "notes": "ROG Astral LC with a 360 mm AIO liquid cooler.",
+   "notes": "ROG Astral LC with a 360 mm AIO liquid cooler. Pad data: a contributor who owns four of these cards reports the same thicknesses as the air-cooled ROG Astral (values copied from that card, source t.me/termalpad_cards/1440). Check before cutting.",
    "url": "https://www.paddb.com/gpu/rtx-5090-asus-rog-astral-lc-32gb"
   },
   {
@@ -7069,11 +7069,11 @@
    "brand": "Sapphire",
    "model": "PULSE 8GB",
    "revisions": "",
-   "pad_thicknesses": "VRAM: 1.5–2.0 mm; VRM: 1.5–2.0 mm",
+   "pad_thicknesses": "VRAM: 1.5 mm; VRM: 1.5 mm (one pad 1.75 mm); Back: 3.0 mm",
    "pad_sizes": "",
    "documented": "yes",
    "source_type": "Measured",
-   "notes": "PULSE retail model. Pad sizes: TechPowerUp measured 1.5 mm (Pulse OC), Igor's Lab 2.0 mm. Measure your old pads before cutting.",
+   "notes": "PULSE retail model. Pad sizes: TechPowerUp measured 1.5 mm (Pulse OC), Igor's Lab 2.0 mm. Measure your old pads before cutting. Pad thicknesses updated from Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1336).",
    "url": "https://www.paddb.com/gpu/rx-6600-sapphire-pulse-8gb"
   },
   {
