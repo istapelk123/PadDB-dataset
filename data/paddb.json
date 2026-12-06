@@ -2,7 +2,7 @@
  "name": "PadDB GPU thermal pad database",
  "url": "https://www.paddb.com/data/",
  "license": "CC BY 4.0",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "columns": [
   "id",
   "gpu",
@@ -5255,6 +5255,19 @@
    "source_type": "",
    "notes": "3-slot baseline model with ARGB side lighting.",
    "url": "https://www.paddb.com/gpu/rtx-4080-zotac-trinity-16gb"
+  },
+  {
+   "id": "rtx-4080-super-asus-proart-oc-16gb",
+   "gpu": "RTX 4080 SUPER",
+   "brand": "ASUS",
+   "model": "ProArt OC 16GB",
+   "revisions": "",
+   "pad_thicknesses": "All pads: 2.0 mm (used factory pads measure 1.6–1.7 mm)",
+   "pad_sizes": "",
+   "documented": "yes",
+   "source_type": "Measured",
+   "notes": "Model code PROART-RTX4080S-O16G. Pad data: user contribution via the PadDB form (Dec 2026). The owner measured the used factory pads at 1.6–1.7 mm with a Thermal Grizzly PadMate, which maps them to 2.0 mm new pads, since used pads stay compressed. No split per zone given. After repadding with 2.0 mm and a Thermal Grizzly PhaseSheet PTM on the GPU, the hotspot delta dropped from 30–40 °C (max 110 °C) to about 10 °C at around 60 °C GPU. One source, check before cutting.",
+   "url": "https://www.paddb.com/gpu/rtx-4080-super-asus-proart-oc-16gb"
   },
   {
    "id": "rtx-4080-super-asus-rog-strix-16gb",
