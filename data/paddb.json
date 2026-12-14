@@ -2,7 +2,7 @@
  "name": "PadDB GPU thermal pad database",
  "url": "https://www.paddb.com/data/",
  "license": "CC BY 4.0",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "columns": [
   "id",
   "gpu",
@@ -3403,11 +3403,11 @@
    "brand": "EVGA",
    "model": "FTW3 Ultra 24GB",
    "revisions": "Non-LHR",
-   "pad_thicknesses": "VRAM front: 2.25 mm; VRM: 2.75 mm; VRAM back: 2.25 mm",
+   "pad_thicknesses": "VRAM front: 2.25 mm; VRM strip: 2.75 mm; Side strip: 2.25 mm; Back: 2.75 mm",
    "pad_sizes": "",
    "documented": "yes",
    "source_type": "Official",
-   "notes": "Triple-fan FTW3 Ultra with iCX3 sensors. Pad sizes: official, posted by EVGA staff on the EVGA forum. Pad thicknesses updated from Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/663).",
+   "notes": "3.5-slot triple-fan cooler. Pad sizes: EVGA tech support on forums.evga.com, listed for the FTW3 Black (24G-P5-4981); the Ultra is assumed to use the same cooler. Check before cutting.",
    "url": "https://www.paddb.com/gpu/rtx-3090-evga-ftw3-ultra-24gb"
   },
   {
@@ -3507,11 +3507,11 @@
    "brand": "Gigabyte",
    "model": "Gaming OC 24G",
    "revisions": "Rev 1.0",
-   "pad_thicknesses": "VRAM: 2.0 mm (front and back); VRM: 1.0 mm / 1.25 mm; Backplate (center): 3.0 mm; Backplate (behind caps): 1.25 mm",
+   "pad_thicknesses": "VRAM: 1.75 mm; VRM: 2 mm / 1.5 mm; Backplate (behind caps): 1.25 mm",
    "pad_sizes": "",
    "documented": "yes",
    "source_type": "Community",
-   "notes": "Triple-fan Gaming OC. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1747). Colour-coded PCB photo. Pad thicknesses updated from Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1082, t.me/termalpad_cards/320). Check before cutting.",
+   "notes": "Triple-fan Gaming OC. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1747). Colour-coded PCB photo. Check before cutting.",
    "url": "https://www.paddb.com/gpu/rtx-3090-aorus-gaming-oc-24g"
   },
   {
@@ -3611,11 +3611,11 @@
    "brand": "ZOTAC",
    "model": "AMP Extreme Holo 24G",
    "revisions": "Rev 1.0",
-   "pad_thicknesses": "VRAM front: 2.25 mm; VRM: 2.5 mm; VRAM back: 3.25–3.5 mm",
+   "pad_thicknesses": "VRAM front: 2.0 mm; VRM: 2.3 mm",
    "pad_sizes": "",
    "documented": "yes",
    "source_type": "Measured",
-   "notes": "Triple-fan AMP Extreme Holo with ARGB lighting. Pad sizes: measured by TechPowerUp in its review teardown. One source, check before cutting. Pad thicknesses updated from Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/643).",
+   "notes": "Triple-fan AMP Extreme Holo with ARGB lighting. Pad sizes: measured by TechPowerUp in its review teardown. One source, check before cutting.",
    "url": "https://www.paddb.com/gpu/rtx-3090-zotac-amp-extreme-holo-24g"
   },
   {
@@ -3871,11 +3871,11 @@
    "brand": "MSI",
    "model": "Ventus 2X 8G (Black)",
    "revisions": "",
-   "pad_thicknesses": "",
+   "pad_thicknesses": "VRAM: 1.25 mm",
    "pad_sizes": "",
-   "documented": "no",
-   "source_type": "",
-   "notes": "Dual-fan entry-level design (TORX 4.0 fans).",
+   "documented": "yes",
+   "source_type": "Community",
+   "notes": "Dual-fan entry-level design (TORX 4.0 fans). Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1579), marked as verified. Only the memory pads are marked.",
    "url": "https://www.paddb.com/gpu/rtx-4060-msi-ventus-2x-8g-black"
   },
   {
@@ -3884,11 +3884,11 @@
    "brand": "MSI",
    "model": "Ventus 2X 8G (White)",
    "revisions": "",
-   "pad_thicknesses": "",
+   "pad_thicknesses": "VRAM: 1.25 mm",
    "pad_sizes": "",
-   "documented": "no",
-   "source_type": "",
-   "notes": "White variant of the above model.",
+   "documented": "yes",
+   "source_type": "Measured",
+   "notes": "White variant of the above model. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1579), measured on the Ventus 2X 8G; same PCB.",
    "url": "https://www.paddb.com/gpu/rtx-4060-msi-ventus-2x-8g-white"
   },
   {
@@ -4079,11 +4079,11 @@
    "brand": "MSI",
    "model": "Ventus 2X 8G (Black)",
    "revisions": "",
-   "pad_thicknesses": "",
+   "pad_thicknesses": "VRAM: 1.5 mm (2 pads) / 0.5 mm (2 pads); VRM: 1.5 mm",
    "pad_sizes": "",
-   "documented": "no",
-   "source_type": "",
-   "notes": "Dual-fan entry-level design (TORX 4.0 fans).",
+   "documented": "yes",
+   "source_type": "Community",
+   "notes": "Dual-fan entry-level design (TORX 4.0 fans). Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1597). The source notes the 0.5 mm memory pads may need to be thicker, check before cutting.",
    "url": "https://www.paddb.com/gpu/rtx-4060-ti-msi-ventus-2x-8g-black"
   },
   {
@@ -5899,11 +5899,11 @@
    "brand": "ASUS",
    "model": "Dual 8GB",
    "revisions": "OC and non-OC",
-   "pad_thicknesses": "",
+   "pad_thicknesses": "Front: 1.75 mm (measured 1.55 mm); Back (PCB to backplate): 2.75 mm (measured 2.57 mm)",
    "pad_sizes": "",
-   "documented": "no",
-   "source_type": "",
-   "notes": "Compact 2.5-slot dual-fan variant.",
+   "documented": "yes",
+   "source_type": "Community",
+   "notes": "Compact 2.5-slot dual-fan variant. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1748). Caliper measurements of used pads; 1.75 mm and 2.75 mm are the recommended replacements.",
    "url": "https://www.paddb.com/gpu/rtx-5060-ti-asus-dual-8gb"
   },
   {
@@ -7758,11 +7758,11 @@
    "brand": "ASUS",
    "model": "Dual OC 16GB",
    "revisions": "",
-   "pad_thicknesses": "",
+   "pad_thicknesses": "VRAM: 2 mm; VRM: 1.5 mm / 1.75 mm",
    "pad_sizes": "",
-   "documented": "no",
-   "source_type": "",
-   "notes": "Dual-fan compact card.",
+   "documented": "yes",
+   "source_type": "Community",
+   "notes": "Dual-fan compact card. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1722). Sizes: VRAM 45×14.1×2 and 26.1×14.1×2 mm; VRM strips 53.5×6×1.5 and 77×6×1.75 mm.",
    "url": "https://www.paddb.com/gpu/rx-7800-xt-asus-dual-oc-16gb"
   },
   {
@@ -8356,11 +8356,11 @@
    "brand": "ASUS",
    "model": "Prime OC 16GB",
    "revisions": "",
-   "pad_thicknesses": "",
+   "pad_thicknesses": "VRAM: 2 mm; VRM: 2 mm; Backplate: 2.5 mm",
    "pad_sizes": "",
-   "documented": "no",
-   "source_type": "",
-   "notes": "Midrange ASUS Prime model",
+   "documented": "yes",
+   "source_type": "Community",
+   "notes": "Midrange ASUS Prime model. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1723).",
    "url": "https://www.paddb.com/gpu/rx-9070-xt-asus-prime-oc-16gb"
   },
   {
@@ -8369,11 +8369,11 @@
    "brand": "ASUS",
    "model": "TUF Gaming OC 16GB",
    "revisions": "",
-   "pad_thicknesses": "",
+   "pad_thicknesses": "VRAM: 1.75 mm; VRM: 2.25 mm; Small pads: 2 mm; Backplate: 2.75 mm",
    "pad_sizes": "",
-   "documented": "no",
-   "source_type": "",
-   "notes": "Triple-fan",
+   "documented": "yes",
+   "source_type": "Community",
+   "notes": "Triple-fan. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1739). Sizes: VRAM 14×12×1.75 mm; VRM strips 74.5×6 and 64.5×6×2.25 mm; small pads 9.5×7 and 8.5×5.5×2 mm; backplate 76.5×7.91, 66.7×7.91, 33.28×13.15 and 41.53×15.1×2.75 mm.",
    "url": "https://www.paddb.com/gpu/rx-9070-xt-asus-tuf-gaming-oc-16gb"
   },
   {
