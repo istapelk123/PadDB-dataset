@@ -2,7 +2,7 @@
  "name": "PadDB GPU thermal pad database",
  "url": "https://www.paddb.com/data/",
  "license": "CC BY 4.0",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "columns": [
   "id",
   "gpu",
@@ -5756,11 +5756,11 @@
    "brand": "ASUS",
    "model": "Dual 8GB",
    "revisions": "OC and non-OC",
-   "pad_thicknesses": "",
+   "pad_thicknesses": "Front: 1.75 mm (measured 1.55 mm); Back (PCB to backplate): 2.75 mm (measured 2.57 mm)",
    "pad_sizes": "",
-   "documented": "no",
-   "source_type": "",
-   "notes": "Dual-fan dual-slot entry-level model; relatively compact design.",
+   "documented": "yes",
+   "source_type": "Community",
+   "notes": "Compact 2.5-slot dual-fan variant. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1748). Caliper measurements of used pads; 1.75 mm and 2.75 mm are the recommended replacements.",
    "url": "https://www.paddb.com/gpu/rtx-5060-asus-dual-8gb"
   },
   {
