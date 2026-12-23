@@ -2,7 +2,7 @@
  "name": "PadDB GPU thermal pad database",
  "url": "https://www.paddb.com/data/",
  "license": "CC BY 4.0",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "columns": [
   "id",
   "gpu",
@@ -17,6 +17,58 @@
   "url"
  ],
  "cards": [
+  {
+   "id": "gtx-1660-asus-tuf-gaming-6gb",
+   "gpu": "GTX 1660",
+   "brand": "ASUS",
+   "model": "TUF Gaming 6GB",
+   "revisions": "",
+   "pad_thicknesses": "VRAM: 2.0 mm",
+   "pad_sizes": "",
+   "documented": "yes",
+   "source_type": "Community",
+   "notes": "Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1617). Annotated PCB photo; only the memory pads are marked, VRM not stated. Check before cutting.",
+   "url": "https://www.paddb.com/gpu/gtx-1660-asus-tuf-gaming-6gb"
+  },
+  {
+   "id": "gtx-1660-kfa2-6gb",
+   "gpu": "GTX 1660",
+   "brand": "GALAX",
+   "model": "6GB",
+   "revisions": "",
+   "pad_thicknesses": "VRAM: 2.0 mm; VRM: 2.25 mm",
+   "pad_sizes": "",
+   "documented": "yes",
+   "source_type": "Community",
+   "notes": "Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1127). Annotated PCB and cooler photo; the source does not name the exact KFA2 model. Check before cutting.",
+   "url": "https://www.paddb.com/gpu/gtx-1660-kfa2-6gb"
+  },
+  {
+   "id": "gtx-1660-msi-ventus-xs-6g-oc",
+   "gpu": "GTX 1660",
+   "brand": "MSI",
+   "model": "Ventus XS 6G OC",
+   "revisions": "V1",
+   "pad_thicknesses": "VRAM: 2.0 mm; VRM: 0.5 mm",
+   "pad_sizes": "",
+   "documented": "yes",
+   "source_type": "Community",
+   "notes": "Dual-fan Ventus XS. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1387). Hand-drawn diagram, no photo of the card. Check before cutting.",
+   "url": "https://www.paddb.com/gpu/gtx-1660-msi-ventus-xs-6g-oc"
+  },
+  {
+   "id": "gtx-1660-zotac-twin-fan-6gb",
+   "gpu": "GTX 1660",
+   "brand": "ZOTAC",
+   "model": "Twin Fan 6GB",
+   "revisions": "",
+   "pad_thicknesses": "VRAM: 2.0 mm; VRM: 2.0 mm",
+   "pad_sizes": "",
+   "documented": "yes",
+   "source_type": "Community",
+   "notes": "Dual-fan ZOTAC Gaming card. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1237). Annotated cooler photo. Check before cutting.",
+   "url": "https://www.paddb.com/gpu/gtx-1660-zotac-twin-fan-6gb"
+  },
   {
    "id": "rtx-2060-asus-dual-12gb",
    "gpu": "RTX 2060",
@@ -198,6 +250,19 @@
    "source_type": "Measured",
    "notes": "Dual-fan WindForce design. Pad sizes: measured by GPU repair shop GpuZelenograd (github.com/GpuZelenograd). One source, check before cutting. Pad thicknesses updated from Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/668).",
    "url": "https://www.paddb.com/gpu/rtx-2060-gigabyte-windforce-oc-6g"
+  },
+  {
+   "id": "rtx-2060-inno3d-twin-x2-6gb",
+   "gpu": "RTX 2060",
+   "brand": "INNO3D",
+   "model": "Twin X2 6GB",
+   "revisions": "",
+   "pad_thicknesses": "VRAM: 0.75 mm; VRM: 2.5 mm",
+   "pad_sizes": "",
+   "documented": "yes",
+   "source_type": "Community",
+   "notes": "Dual-fan Twin X2. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1259). Annotated PCB and cooler photo. Memory size not stated; the GPU marking (200A) points to the 6GB card. Check before cutting.",
+   "url": "https://www.paddb.com/gpu/rtx-2060-inno3d-twin-x2-6gb"
   },
   {
    "id": "rtx-2060-msi-aero-itx-6g",
@@ -458,6 +523,19 @@
    "source_type": "Community",
    "notes": "Simplified dual-fan variant. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/736). Gigabyte support reply with pad sizes; locations not stated. Check before cutting.",
    "url": "https://www.paddb.com/gpu/rtx-2060-super-gigabyte-windforce-oc-8g"
+  },
+  {
+   "id": "rtx-2060-super-inno3d-twin-x2-8gb",
+   "gpu": "RTX 2060 SUPER",
+   "brand": "INNO3D",
+   "model": "Twin X2 8GB",
+   "revisions": "",
+   "pad_thicknesses": "VRAM: 0.5 mm; VRM: 2.5 mm / 2.75 mm",
+   "pad_sizes": "",
+   "documented": "yes",
+   "source_type": "Community",
+   "notes": "Dual-fan Twin X2. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1563). Annotated cooler photo. The iChill X3 has a different cooler. Check before cutting.",
+   "url": "https://www.paddb.com/gpu/rtx-2060-super-inno3d-twin-x2-8gb"
   },
   {
    "id": "rtx-2060-super-msi-gaming-x-trio-8g",
@@ -2246,11 +2324,11 @@
    "brand": "Gigabyte",
    "model": "Gaming OC 8G",
    "revisions": "Rev 1.0 (non-LHR)",
-   "pad_thicknesses": "VRAM (front): 1.0 mm; VRM (main): 1.0 mm; VRM (side strip): 1.5 mm",
+   "pad_thicknesses": "VRAM (front): 0.75 mm (1.0 mm reported); VRM (main): 1.0 mm; VRM (side strip): 1.0 mm (1.5 mm reported)",
    "pad_sizes": "",
    "documented": "yes",
    "source_type": "Measured",
-   "notes": "Triple-fan Gaming OC. Original non-LHR release. Pad sizes: GpuZelenograd (measured) and thermalpad.eu agree on 1.0 mm for VRAM and VRM; the side strip is 1.5 mm per thermalpad.eu. Check before cutting.",
+   "notes": "Triple-fan Gaming OC. Original non-LHR release. Pad thicknesses updated from Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/802): 0.75 mm on the VRAM and 1.0 mm on the VRM for Rev 1.0. GpuZelenograd reports 1.0 mm for VRAM and VRM (revision not stated); thermalpad.eu reports a 1.5 mm side strip. Check before cutting.",
    "url": "https://www.paddb.com/gpu/rtx-3060-ti-gigabyte-gaming-oc-8g"
   },
   {
@@ -2259,12 +2337,25 @@
    "brand": "Gigabyte",
    "model": "Gaming OC 8G",
    "revisions": "Rev 2.0 (LHR)",
-   "pad_thicknesses": "VRAM (front): 0.75 mm (newer revision: 0.3–0.45 mm gap, use putty); VRM (main): 1.0 mm; VRM (side strip): 1.0 mm",
+   "pad_thicknesses": "VRAM (front): 0.75 mm; VRM (main): 1.0 mm; VRM (side strip): 1.0 mm",
    "pad_sizes": "",
    "documented": "yes",
-   "source_type": "Measured",
-   "notes": "Triple-fan Gaming OC, LHR revision. Pad sizes: GpuZelenograd (measured) and thermalpad.eu agree on 1.0 mm for VRAM and VRM; the side strip is 1.5 mm per thermalpad.eu. Revision of the measured card unknown. Pad thicknesses updated from Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/242, t.me/termalpad_cards/802, t.me/termalpad_cards/1422). Check before cutting.",
+   "source_type": "",
+   "notes": "Triple-fan Gaming OC, LHR revision. Pad sizes are not confirmed on a Rev 2.0 card: they come from Gaming OC Rev 1.0, Gaming OC PRO Rev 1.0 and Gaming OC PRO Rev 3.0, which all use the same thicknesses. Source: Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/242, t.me/termalpad_cards/802, t.me/termalpad_cards/1665). Use soft pads. Check before cutting.",
    "url": "https://www.paddb.com/gpu/rtx-3060-ti-gigabyte-gaming-oc-8g-rev-2-0-lhr"
+  },
+  {
+   "id": "rtx-3060-ti-gigabyte-gaming-oc-8g-gddr6x",
+   "gpu": "RTX 3060 Ti",
+   "brand": "Gigabyte",
+   "model": "Gaming OC 8G GDDR6X",
+   "revisions": "Rev 1.0",
+   "pad_thicknesses": "VRAM: 0.3–0.45 mm gap (use putty); VRM: 1.0 mm / 0.75 mm; Other: 1.5 mm / 2.0 mm / 2.25 mm; Back: 2.75 mm (optional)",
+   "pad_sizes": "",
+   "documented": "yes",
+   "source_type": "Community",
+   "notes": "Triple-fan Gaming OC with GDDR6X memory (GV-N306TXGAMING OC-8GD). Not the same card as the GDDR6 Gaming OC Rev 1.0 or Rev 2.0. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1422). Annotated PCB and cooler photo. Check before cutting.",
+   "url": "https://www.paddb.com/gpu/rtx-3060-ti-gigabyte-gaming-oc-8g-gddr6x"
   },
   {
    "id": "rtx-3060-ti-gigabyte-vision-oc-8g",
@@ -7272,6 +7363,19 @@
    "url": "https://www.paddb.com/gpu/rx-6700-xt-msi-gaming-x-12g"
   },
   {
+   "id": "rx-6700-xt-powercolor-red-devil-12gb",
+   "gpu": "RX 6700 XT",
+   "brand": "PowerColor",
+   "model": "Red Devil 12GB",
+   "revisions": "",
+   "pad_thicknesses": "VRAM: 1.0 mm; VRM: 1.25 mm / 1.5 mm",
+   "pad_sizes": "",
+   "documented": "yes",
+   "source_type": "Community",
+   "notes": "Triple-fan Red Devil (AXRX 6700XT 12GBD6-3DHE/OC). Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/402). Annotated cooler photo. The source reports weak contact with 1.0 mm on the VRM. Check before cutting.",
+   "url": "https://www.paddb.com/gpu/rx-6700-xt-powercolor-red-devil-12gb"
+  },
+  {
    "id": "rx-6700-xt-sapphire-pulse-12gb",
    "gpu": "RX 6700 XT",
    "brand": "Sapphire",
@@ -7322,6 +7426,19 @@
    "source_type": "",
    "notes": "Triple-fan GAMING X TRIO.",
    "url": "https://www.paddb.com/gpu/rx-6750-xt-msi-gaming-x-trio-12g"
+  },
+  {
+   "id": "rx-6750-xt-powercolor-red-devil-12gb",
+   "gpu": "RX 6750 XT",
+   "brand": "PowerColor",
+   "model": "Red Devil 12GB",
+   "revisions": "",
+   "pad_thicknesses": "VRAM: 1.0 mm; VRM: 1.5 mm (I/O side) / 2.0 mm (power side); Other: 2.0 mm",
+   "pad_sizes": "",
+   "documented": "yes",
+   "source_type": "Community",
+   "notes": "Triple-fan Red Devil. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1630). Annotated PCB photo; the other 2.0 mm pad is the small one near the power connectors. Check before cutting.",
+   "url": "https://www.paddb.com/gpu/rx-6750-xt-powercolor-red-devil-12gb"
   },
   {
    "id": "rx-6750-xt-sapphire-pulse-12gb",
