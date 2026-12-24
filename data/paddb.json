@@ -2,7 +2,7 @@
  "name": "PadDB GPU thermal pad database",
  "url": "https://www.paddb.com/data/",
  "license": "CC BY 4.0",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "columns": [
   "id",
   "gpu",
@@ -959,11 +959,11 @@
    "brand": "ASUS",
    "model": "ROG Strix 8GB",
    "revisions": "OC and non-OC",
-   "pad_thicknesses": "VRAM: 1 mm; VRM: 1.5 mm",
+   "pad_thicknesses": "Front (all): 1.5 mm; Back: 3.0 mm",
    "pad_sizes": "",
    "documented": "yes",
-   "source_type": "Community",
-   "notes": "Triple-fan with ARGB LEDs. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/556). Annotated photo of PCB. Check before cutting.",
+   "source_type": "Measured",
+   "notes": "2.7-slot high-end model with Axial-tech fans. Pad sizes: measured by GPU repair shop GpuZelenograd (github.com/GpuZelenograd). One source, check before cutting.",
    "url": "https://www.paddb.com/gpu/rtx-2080-asus-rog-strix-8gb"
   },
   {
@@ -2597,11 +2597,11 @@
    "brand": "ASUS",
    "model": "ROG Strix 8GB",
    "revisions": "Rev 1.0",
-   "pad_thicknesses": "VRAM: 2 mm; VRM: 1.5 mm / 2.5 mm; Backplate: 2.5 mm / 0.5 mm; Frame: 1 mm",
+   "pad_thicknesses": "VRAM: 2.0–2.25 mm; VRM: 1.5 mm; Inductors: 2.75 mm; VRM near I/O: 1.25 mm; Backplate: 2.75 mm",
    "pad_sizes": "",
    "documented": "yes",
-   "source_type": "Community",
-   "notes": "Flagship model with metal shroud. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1407). Colour-coded photo. Check before cutting.",
+   "source_type": "Measured",
+   "notes": "Triple-fan ROG Strix. Original non-LHR release. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1285, t.me/termalpad_cards/250). Two posts for this exact card: an annotated PCB and a teardown photo. The second one lists 2.0 mm VRAM, a 2.5 mm backplate and one 1.0 mm backplate strip. Check before cutting.",
    "url": "https://www.paddb.com/gpu/rtx-3070-asus-rog-strix-8gb"
   },
   {
@@ -2766,11 +2766,11 @@
    "brand": "Gigabyte",
    "model": "Gaming OC 8G",
    "revisions": "Rev 1.0",
-   "pad_thicknesses": "VRAM front: 2.25 mm; VRM: 1.0 mm; Back: 3.0 mm",
+   "pad_thicknesses": "VRAM front: 1.0 mm; VRM: 1.5 mm; Back: 3.0 mm",
    "pad_sizes": "",
    "documented": "yes",
    "source_type": "Measured",
-   "notes": "Triple-fan Gaming OC. Pad sizes: GpuZelenograd and TechPowerUp (both measured) agree on 2.0 mm VRAM; for the VRM, GpuZelenograd measured 1.0 mm and TechPowerUp 1.3 mm. Pad thicknesses updated from Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/424). Check before cutting.",
+   "notes": "Triple-fan Gaming OC. Original non-LHR release. Pad sizes: measured by GPU repair shop GpuZelenograd (github.com/GpuZelenograd). One source, check before cutting. Revision of the measured card unknown.",
    "url": "https://www.paddb.com/gpu/rtx-3070-aorus-gaming-oc-8g"
   },
   {
@@ -3507,11 +3507,11 @@
    "brand": "EVGA",
    "model": "Kingpin 24GB",
    "revisions": "Non-LHR",
-   "pad_thicknesses": "Cooler: 2.25 mm; Cooler 6×6 pads: 2.75 mm; Heatsink: 2.25 mm",
+   "pad_thicknesses": "VRAM: 2.25 mm; VRM: 2.25 mm; Backplate VRAM: 2.5 mm; Backplate GPU: 2.0 mm",
    "pad_sizes": "",
    "documented": "yes",
    "source_type": "Community",
-   "notes": "Hybrid water cooling, OC-edition. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/712). EVGA pad list. Check before cutting.",
+   "notes": "Kingpin Hybrid with a 360 mm AIO cooler, built for extreme overclocking. Pad data: EVGA pad list for the cooler side via Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/711). Backplate sizes: EVGA recommendation as quoted by a user on the EVGA forum. Check before cutting.",
    "url": "https://www.paddb.com/gpu/rtx-3090-evga-kingpin-24gb"
   },
   {
@@ -3598,11 +3598,11 @@
    "brand": "Gigabyte",
    "model": "Gaming OC 24G",
    "revisions": "Rev 1.0",
-   "pad_thicknesses": "VRAM: 1.75 mm; VRM: 2 mm / 1.5 mm; Backplate (behind caps): 1.25 mm",
+   "pad_thicknesses": "VRAM: 2.0 mm (front and back); VRM: 1.0 mm / 1.25 mm; Backplate (center): 3.0 mm; Backplate (behind caps): 1.25 mm",
    "pad_sizes": "",
    "documented": "yes",
    "source_type": "Community",
-   "notes": "Triple-fan Gaming OC. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1747). Colour-coded PCB photo. Check before cutting.",
+   "notes": "Triple-fan Gaming OC. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1082, t.me/termalpad_cards/320). Check before cutting.",
    "url": "https://www.paddb.com/gpu/rtx-3090-aorus-gaming-oc-24g"
   },
   {
@@ -3910,11 +3910,11 @@
    "brand": "Gigabyte",
    "model": "WindForce OC 8G",
    "revisions": "Rev 1.0",
-   "pad_thicknesses": "VRAM: 1.85 mm (2 pads) / 0.75 mm (2 pads); VRM: 1 mm",
+   "pad_thicknesses": "",
    "pad_sizes": "",
-   "documented": "yes",
-   "source_type": "Community",
-   "notes": "Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1742). Gigabyte factory drawing; the two memory pad thicknesses differ, check before cutting.",
+   "documented": "no",
+   "source_type": "",
+   "notes": "Dual-fan WindForce entry-level model.",
    "url": "https://www.paddb.com/gpu/rtx-4060-aorus-windforce-oc-8g"
   },
   {
@@ -4261,11 +4261,11 @@
    "brand": "ASUS",
    "model": "ROG Strix 12GB",
    "revisions": "OC and non-OC",
-   "pad_thicknesses": "VRAM: 2.25 mm; VRM: 2.5 mm",
+   "pad_thicknesses": "",
    "pad_sizes": "",
-   "documented": "yes",
-   "source_type": "Community",
-   "notes": "3.15-slot triple-fan flagship model (12GB, 192-bit). Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1213). Annotated cooler photo with sizes. Check before cutting.",
+   "documented": "no",
+   "source_type": "",
+   "notes": "3.15-slot triple-fan with ARGB tail-light accents.",
    "url": "https://www.paddb.com/gpu/rtx-4070-asus-rog-strix-12gb"
   },
   {
@@ -4274,11 +4274,11 @@
    "brand": "ASUS",
    "model": "TUF Gaming 12GB",
    "revisions": "OC and non-OC",
-   "pad_thicknesses": "VRAM: 2 mm; VRM: 1.5 mm; Backplate: 2 mm / 1 mm",
+   "pad_thicknesses": "",
    "pad_sizes": "",
-   "documented": "yes",
-   "source_type": "Community",
-   "notes": "Triple-fan TUF Gaming with metal shroud. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1743). Annotated PCB and backplate photo. Check before cutting.",
+   "documented": "no",
+   "source_type": "",
+   "notes": "Triple-fan TUF Gaming with metal shroud.",
    "url": "https://www.paddb.com/gpu/rtx-4070-asus-tuf-gaming-12gb"
   },
   {
@@ -4365,11 +4365,11 @@
    "brand": "Gigabyte",
    "model": "Gaming OC 12G",
    "revisions": "Rev 1.0",
-   "pad_thicknesses": "VRAM: 2 mm; VRM: 1.25 mm / 1.5 mm; Small pads: 1.25 mm / 2.5 mm",
+   "pad_thicknesses": "",
    "pad_sizes": "",
-   "documented": "yes",
-   "source_type": "Community",
-   "notes": "Triple-fan WindForce OC edition. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1447). Colour-coded cooler photo (stock measurements). Check before cutting.",
+   "documented": "no",
+   "source_type": "",
+   "notes": "WindForce 3X with ARGB lighting.",
    "url": "https://www.paddb.com/gpu/rtx-4070-aorus-gaming-oc-12g"
   },
   {
@@ -4417,11 +4417,11 @@
    "brand": "Palit",
    "model": "Dual 12GB",
    "revisions": "",
-   "pad_thicknesses": "VRAM: 2 mm; VRM: 2 mm; Small pads: 2.5 mm",
+   "pad_thicknesses": "VRAM: 2.25 mm; VRM: 2 mm / 2.25 mm",
    "pad_sizes": "",
    "documented": "yes",
    "source_type": "Community",
-   "notes": "Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/971). Colour-coded cooler photo. Check before cutting.",
+   "notes": "Dual-fan entry-level model. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/898). Palit factory pad drawing. Check before cutting.",
    "url": "https://www.paddb.com/gpu/rtx-4070-palit-dual-12gb"
   },
   {
@@ -4482,11 +4482,11 @@
    "brand": "ZOTAC",
    "model": "Twin Edge 12G",
    "revisions": "OC",
-   "pad_thicknesses": "VRAM: 1.75 mm (top) / 0.75 mm (side); VRM: 1.5 mm / 1.25–1.5 mm",
+   "pad_thicknesses": "VRAM: 1.75 mm; VRM: 1.75 mm",
    "pad_sizes": "",
    "documented": "yes",
-   "source_type": "Community",
-   "notes": "Dual-fan model (White Edition available). Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1565). Annotated PCB photo (@danxhardware). Check before cutting.",
+   "source_type": "Measured",
+   "notes": "Dual-fan SFF card, approximately 2-slot. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1638). Teardown photo of this exact card, one source. Check before cutting. test2",
    "url": "https://www.paddb.com/gpu/rtx-4070-zotac-twin-edge-12g"
   },
   {
@@ -5093,11 +5093,11 @@
    "brand": "ASUS",
    "model": "ROG Strix 16GB",
    "revisions": "Original and V2",
-   "pad_thicknesses": "VRAM: 1.25 mm; VRM: 1.5 mm",
+   "pad_thicknesses": "VRAM: 1.25 mm; VRM (front): 2.0 mm; Back caps: 1.0 mm; Back: 3.0 mm",
    "pad_sizes": "",
    "documented": "yes",
-   "source_type": "Community",
-   "notes": "Q1 2024 launch; 16GB (256-bit) refresh. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1454). Annotated PCB photo. Check before cutting.",
+   "source_type": "Measured",
+   "notes": "Pad sizes: measured by GPU repair shop GpuZelenograd (github.com/GpuZelenograd) on the ROG Strix 4080/4090 (short PCB). One source, check before cutting. Soft 1.5 mm VRAM pads are a common replacement.",
    "url": "https://www.paddb.com/gpu/rtx-4080-asus-rog-strix-16gb"
   },
   {
@@ -5236,11 +5236,11 @@
    "brand": "Gigabyte",
    "model": "Gaming OC 16G",
    "revisions": "Rev 1.0",
-   "pad_thicknesses": "VRAM: 2.25 mm; VRM: 1.25 mm",
+   "pad_thicknesses": "VRAM: 2 mm; VRM: 1.5 mm / 1 mm; Inductors: 3 mm; Other: 1 mm",
    "pad_sizes": "",
    "documented": "yes",
    "source_type": "Community",
-   "notes": "Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1316). Gigabyte support reply with pad sizes; 8× 14×12 pads match the 8 memory chips. Check before cutting.",
+   "notes": "WindForce 3X cooler; 320W TDP. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1294). Photo of replacement (Thermalright) pads fitted by a user, not stock. Check before cutting.",
    "url": "https://www.paddb.com/gpu/rtx-4080-aorus-gaming-oc-16g"
   },
   {
@@ -5249,11 +5249,11 @@
    "brand": "MSI",
    "model": "Gaming X Trio 16G",
    "revisions": "",
-   "pad_thicknesses": "VRAM: 1 mm; VRM: 2.5 mm / 1.5 mm; Small pads: 2 mm / 2.75 mm; Backplate: 3.5 mm",
+   "pad_thicknesses": "VRAM: 1 mm; VRM: 2.5 mm / 2 mm / 1.25 mm; Backplate: 3.5 mm; Other: 0.25–2.5 mm",
    "pad_sizes": "",
    "documented": "yes",
    "source_type": "Community",
-   "notes": "Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1072). Colour-coded photo of cooler, frame and backplate; channel says the same waterblocks as the 4080 version fit. Check before cutting.",
+   "notes": "Triple-fan ARGB design; approximately 3 slots thick. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1044). MSI factory pad sheet. Check before cutting.",
    "url": "https://www.paddb.com/gpu/rtx-4080-msi-gaming-x-trio-16g"
   },
   {
@@ -5847,11 +5847,11 @@
    "brand": "ASUS",
    "model": "Dual 8GB",
    "revisions": "OC and non-OC",
-   "pad_thicknesses": "Front: 1.75 mm (measured 1.55 mm); Back (PCB to backplate): 2.75 mm (measured 2.57 mm)",
+   "pad_thicknesses": "",
    "pad_sizes": "",
-   "documented": "yes",
-   "source_type": "Community",
-   "notes": "Compact 2.5-slot dual-fan variant. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1748). Caliper measurements of used pads; 1.75 mm and 2.75 mm are the recommended replacements.",
+   "documented": "no",
+   "source_type": "",
+   "notes": "Dual-fan dual-slot entry-level model; relatively compact design.",
    "url": "https://www.paddb.com/gpu/rtx-5060-asus-dual-8gb"
   },
   {
@@ -7212,11 +7212,11 @@
    "brand": "Sapphire",
    "model": "PULSE 8GB",
    "revisions": "",
-   "pad_thicknesses": "VRAM: 1.5 mm; VRM: 1.5 mm (one pad 1.75 mm); Back: 3.0 mm",
+   "pad_thicknesses": "VRAM: 1.5–2.0 mm; VRM: 1.5–2.0 mm",
    "pad_sizes": "",
    "documented": "yes",
    "source_type": "Measured",
-   "notes": "PULSE retail model. Pad sizes: TechPowerUp measured 1.5 mm (Pulse OC), Igor's Lab 2.0 mm. Measure your old pads before cutting. Pad thicknesses updated from Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1336).",
+   "notes": "PULSE retail model. Pad sizes: TechPowerUp measured 1.5 mm (Pulse OC), Igor's Lab 2.0 mm. Measure your old pads before cutting.",
    "url": "https://www.paddb.com/gpu/rx-6600-sapphire-pulse-8gb"
   },
   {
@@ -7472,11 +7472,11 @@
    "brand": "Gigabyte",
    "model": "GAMING OC 16G",
    "revisions": "",
-   "pad_thicknesses": "VRAM: 1.5 mm; VRM: 1 mm; Backplate (behind GPU): 3 mm",
+   "pad_thicknesses": "VRAM: 0.65 mm; VRM: 1.0 mm; Small strip: 1.25 mm",
    "pad_sizes": "",
    "documented": "yes",
-   "source_type": "Community",
-   "notes": "WINDFORCE 3X GAMING OC. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/587). Annotated photo of PCB. Check before cutting.",
+   "source_type": "",
+   "notes": "WINDFORCE 3X GAMING OC. Pad data: Gigabyte support reply for GV-R68GAMING OC-16GD, shared in Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1602). Gigabyte lists sizes only; the zones follow from the pad dimensions. Check before cutting.",
    "url": "https://www.paddb.com/gpu/rx-6800-gigabyte-gaming-oc-16g"
   },
   {
@@ -7485,11 +7485,11 @@
    "brand": "MSI",
    "model": "Gaming X Trio 16G",
    "revisions": "",
-   "pad_thicknesses": "VRAM: 2.25 mm / 1.75 mm; VRM: 1.5 mm; Plate/other: 1.25–2.25 mm",
+   "pad_thicknesses": "",
    "pad_sizes": "",
-   "documented": "yes",
-   "source_type": "Community",
-   "notes": "Triple-fan GAMING X TRIO. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/438). MSI factory pad sheet. Check before cutting.",
+   "documented": "no",
+   "source_type": "",
+   "notes": "Triple-fan GAMING X TRIO.",
    "url": "https://www.paddb.com/gpu/rx-6800-msi-gaming-x-trio-16g"
   },
   {
@@ -7498,11 +7498,11 @@
    "brand": "Sapphire",
    "model": "PULSE 16GB",
    "revisions": "",
-   "pad_thicknesses": "VRAM: 1.25–1.5 mm; VRM: 1.5 mm",
+   "pad_thicknesses": "",
    "pad_sizes": "",
-   "documented": "yes",
-   "source_type": "Community",
-   "notes": "PULSE retail model. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/607). Annotated photo with sizes. Check before cutting.",
+   "documented": "no",
+   "source_type": "",
+   "notes": "PULSE retail model.",
    "url": "https://www.paddb.com/gpu/rx-6800-sapphire-pulse-16gb"
   },
   {
@@ -8447,11 +8447,11 @@
    "brand": "ASRock",
    "model": "Steel Legend 16GB",
    "revisions": "",
-   "pad_thicknesses": "VRAM: 2 mm (very soft); VRM: 2 mm (very soft); GPU: 0.25 mm phase-change pad",
+   "pad_thicknesses": "",
    "pad_sizes": "",
-   "documented": "yes",
-   "source_type": "Community",
-   "notes": "Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1391). Annotated PCB and cooler photo. Check before cutting.",
+   "documented": "no",
+   "source_type": "",
+   "notes": "Mid/high segment RGB",
    "url": "https://www.paddb.com/gpu/rx-9070-xt-asrock-steel-legend-16gb"
   },
   {
