@@ -2,7 +2,7 @@
  "name": "PadDB GPU thermal pad database",
  "url": "https://www.paddb.com/data/",
  "license": "CC BY 4.0",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "columns": [
   "id",
   "gpu",
@@ -4486,7 +4486,7 @@
    "pad_sizes": "",
    "documented": "yes",
    "source_type": "Measured",
-   "notes": "Dual-fan SFF card, approximately 2-slot. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1638). Teardown photo of this exact card, one source. Check before cutting. test2",
+   "notes": "Dual-fan SFF card, approximately 2-slot. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/1638). Teardown photo of this exact card, one source. Check before cutting.",
    "url": "https://www.paddb.com/gpu/rtx-4070-zotac-twin-edge-12g"
   },
   {
