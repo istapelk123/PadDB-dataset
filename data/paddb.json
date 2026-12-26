@@ -2,7 +2,7 @@
  "name": "PadDB GPU thermal pad database",
  "url": "https://www.paddb.com/data/",
  "license": "CC BY 4.0",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "columns": [
   "id",
   "gpu",
@@ -17,6 +17,32 @@
   "url"
  ],
  "cards": [
+  {
+   "id": "gtx-1080-msi-gaming-8g",
+   "gpu": "GTX 1080",
+   "brand": "MSI",
+   "model": "Gaming 8G",
+   "revisions": "",
+   "pad_thicknesses": "VRAM: 1.0 mm; VRM: 1.25 mm; Small pads: 1.0 mm / 1.75 mm",
+   "pad_sizes": "VRAM: 8× 14×12×1.0; VRM: 104.84×7.5×1.25; VRM: 77.4×5×1.25; VRM: 12×6.9×1.25; Small pads: 2× 6.15×6.15×1.0; Small pads: 2× 5×5×1.75",
+   "documented": "yes",
+   "source_type": "Community",
+   "notes": "Twin Frozr VI card. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/554). Pad drawing of this exact card; the pad on the inductors is not stated. Check before cutting.",
+   "url": "https://www.paddb.com/gpu/gtx-1080-msi-gaming-8g"
+  },
+  {
+   "id": "gtx-1080-msi-gaming-x-8g",
+   "gpu": "GTX 1080",
+   "brand": "MSI",
+   "model": "Gaming X 8G",
+   "revisions": "",
+   "pad_thicknesses": "VRAM: 1.0 mm; VRM: 1.25 mm; Inductors: 2.25 mm; Small pads: 1.0 mm / 1.75 mm",
+   "pad_sizes": "VRAM: 8× 14×12×1.0; VRM: 104.84×7.5×1.25; VRM: 77.4×5×1.25; VRM: 12×6.9×1.25; Inductors: 90×8×2.25; Small pads: 2× 6.15×6.15×1.0; Small pads: 2× 5×5×1.75",
+   "documented": "yes",
+   "source_type": "Community",
+   "notes": "Twin Frozr VI card. Pad data: community source, Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/829). Pad drawing of this exact card. A repair shop list gives 1.5 mm for the VRM, 2.5 mm for the inductors and 2.5 mm for the backplate (plastic layer left on). Check before cutting.",
+   "url": "https://www.paddb.com/gpu/gtx-1080-msi-gaming-x-8g"
+  },
   {
    "id": "gtx-1660-asus-tuf-gaming-6gb",
    "gpu": "GTX 1660",
