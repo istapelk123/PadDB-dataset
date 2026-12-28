@@ -2,7 +2,7 @@
  "name": "PadDB GPU thermal pad database",
  "url": "https://www.paddb.com/data/",
  "license": "CC BY 4.0",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "columns": [
   "id",
   "gpu",
@@ -939,6 +939,19 @@
    "source_type": "Official",
    "notes": "Dual-fan Ventus. Pad sizes: official MSI data via thermalwiki.com.",
    "url": "https://www.paddb.com/gpu/rtx-2070-super-msi-ventus-2x-8g"
+  },
+  {
+   "id": "rtx-2070-super-msi-ventus-oc-8g",
+   "gpu": "RTX 2070 SUPER",
+   "brand": "MSI",
+   "model": "Ventus OC 8G",
+   "revisions": "",
+   "pad_thicknesses": "VRAM: 2.25 mm / 2.75 mm; VRM: 1.5 mm; Other: 1.25 mm",
+   "pad_sizes": "",
+   "documented": "yes",
+   "source_type": "Official",
+   "notes": "Dual-fan Ventus. Pad sizes: official MSI pad sheet for this exact card via thermalwiki.com (t.me/termalpad_cards/1388). Memory pads are 10 × 7 mm, the VRM strip is 64.1 × 7.05 mm. The memory uses two thicknesses and a community note says they may be swapped in the drawing. Measure each old memory pad before cutting.",
+   "url": "https://www.paddb.com/gpu/rtx-2070-super-msi-ventus-oc-8g"
   },
   {
    "id": "rtx-2070-super-zotac-amp-8gb",
@@ -2649,11 +2662,11 @@
    "brand": "ASUS",
    "model": "TUF Gaming 8GB",
    "revisions": "Rev 1.0",
-   "pad_thicknesses": "VRAM front: 1.5 mm; Between heatsinks: 2.5 mm; VRM/caps: 2.5 mm + 3.0 mm",
+   "pad_thicknesses": "VRAM front: 2.0 mm; VRM: 2.0 mm; Inductors: 2.0 mm; Back: 2.5 mm; Between heatsinks: 3.0 mm",
    "pad_sizes": "",
    "documented": "yes",
-   "source_type": "",
-   "notes": "Triple-fan ARGB cooler.",
+   "source_type": "Measured",
+   "notes": "Triple-fan ARGB cooler. Pad sizes: measured by GPU repair shop GpuZelenograd (github.com/GpuZelenograd). One source, check before cutting.",
    "url": "https://www.paddb.com/gpu/rtx-3070-asus-tuf-gaming-8gb"
   },
   {
@@ -3520,11 +3533,11 @@
    "brand": "EVGA",
    "model": "FTW3 Ultra 24GB",
    "revisions": "Non-LHR",
-   "pad_thicknesses": "VRAM front: 2.25 mm; VRM strip: 2.75 mm; Side strip: 2.25 mm; Back: 2.75 mm",
+   "pad_thicknesses": "VRAM front: 2.25 mm; VRM: 2.75 mm; VRAM back: 2.25 mm",
    "pad_sizes": "",
    "documented": "yes",
    "source_type": "Official",
-   "notes": "3.5-slot triple-fan cooler. Pad sizes: EVGA tech support on forums.evga.com, listed for the FTW3 Black (24G-P5-4981); the Ultra is assumed to use the same cooler. Check before cutting.",
+   "notes": "Triple-fan FTW3 Ultra with iCX3 sensors. Pad sizes: official, posted by EVGA staff on the EVGA forum. Pad thicknesses updated from Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/663). An EVGA pad list gives 2.0 mm for the back (t.me/termalpad_cards/709). Check before cutting.",
    "url": "https://www.paddb.com/gpu/rtx-3090-evga-ftw3-ultra-24gb"
   },
   {
@@ -3728,11 +3741,11 @@
    "brand": "ZOTAC",
    "model": "AMP Extreme Holo 24G",
    "revisions": "Rev 1.0",
-   "pad_thicknesses": "VRAM front: 2.0 mm; VRM: 2.3 mm",
+   "pad_thicknesses": "VRAM front: 2.25 mm; VRM: 2.5 mm; VRAM back: 3.25–3.5 mm",
    "pad_sizes": "",
    "documented": "yes",
    "source_type": "Measured",
-   "notes": "Triple-fan AMP Extreme Holo with ARGB lighting. Pad sizes: measured by TechPowerUp in its review teardown. One source, check before cutting.",
+   "notes": "Triple-fan AMP Extreme Holo with ARGB lighting. Pad sizes: measured by TechPowerUp in its review teardown. One source, check before cutting. Pad thicknesses updated from Telegram channel “Thermal pad thicknesses” (t.me/termalpad_cards/643).",
    "url": "https://www.paddb.com/gpu/rtx-3090-zotac-amp-extreme-holo-24g"
   },
   {
@@ -3767,11 +3780,11 @@
    "brand": "EVGA",
    "model": "FTW3 Ultra 24GB",
    "revisions": "LHR only",
-   "pad_thicknesses": "VRAM front: 2.25 mm; VRM strip: 2.75 mm; Side strip: 2.25 mm; Back: 2.75 mm",
+   "pad_thicknesses": "VRAM front: 2.25 mm; VRM strip: 2.5–2.75 mm",
    "pad_sizes": "",
    "documented": "yes",
-   "source_type": "Official",
-   "notes": "3.5-slot triple-fan cooler. Pad sizes: EVGA tech support on forums.evga.com, listed for the FTW3 Black (24G-P5-4981); the Ultra is assumed to use the same cooler. Check before cutting.",
+   "source_type": "Community",
+   "notes": "3.5-slot triple-fan cooler. Pad data: community source. Two pad lists agree on 2.25 mm for the front memory. The VRM strip is 2.75 mm in the list for the FTW3 Black (24G-P5-4981) and 2.5 mm in the 3090/3090 Ti FTW list (t.me/termalpad_cards/709). Backplate pads are not confirmed. Measure your old pads before you order.",
    "url": "https://www.paddb.com/gpu/rtx-3090-ti-evga-ftw3-ultra-24gb"
   },
   {
